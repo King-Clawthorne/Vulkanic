@@ -3,8 +3,7 @@
     {
       "name": "Windows",
       "compileCommands": [
-        "${workspaceFolder}/build/compile_commands.json",
-        "${workspaceFolder}/research/build/local/compile_commands.json"
+        "${workspaceFolder}/build/compile_commands.json"
       ],
       "cppStandard": "c++26"
     }
